@@ -665,6 +665,10 @@ Abhishek Das<sup>1</sup>, Samyak Datta<sup>1</sup>, Georgia Gkioxari2<sup>2</sup
 
 > ### Benchmark
 
+* [**AgentRoboCritic: Understanding the Capability of Frontier Agents on Direct Robot Control**](https://arxiv.org/abs/2611.26613) [**arXiv 2026.11**] [[**Github**](https://github.com/cxcscmu/AgentRoboCritic)] [[**Project Page**](https://adu2021.github.io/blog/AgentRoboCritic/)] [[**HuggingFace🤗**](https://huggingface.co/collections/cx-cmu/agentrobocritic)]<br>
+Yiyang Du, Yuxuan Kuang, Qitao Zhao, Yixuan Wang, Zhanqiu Guo, Yi Xu, Xin Li, Wenbin He, Liu Ren, and Chenyan Xiong<br>
+Carnegie Mellon University, University of Illinois at Urbana-Champaign, Bosch Research North America & Bosch Center for Artificial Intelligence (BCAI)
+
 * [**LEASH: Stay Safe in Agentic Robotics**](https://arxiv.org/abs/2611.14115) [**arXiv 2026.11**] [[**Github**](https://github.com/zhuqinfeng1999/LEASH)] [[**Project Page**](https://zhuqinfeng1999.github.io/LEASH/)]<br>
 Qinfeng Zhu, Weiguang Zhao, Ke Sun, Xihao Guo, Yunxi Jiang, Rui Zhang, Lei Fan, and Kaizhu Huang<br>
 Xi'an Jiaotong-Liverpool University, Duke Kunshan University, University of Liverpool, National University of Singapore, CNRS
