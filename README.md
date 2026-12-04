@@ -332,6 +332,9 @@ Luozheng Qin, Yuhan Zhu, Changhai Zhou, Qian Qiao, Jun Gao, Yuhua Zhou, Harry Zh
 * [**RobotUse: Allocating Computation, Context, and Decisions**](https://arxiv.org/abs/2610.04929) [**arXiv 2026.10**] [[**Project Page**](https://robotuse-team.github.io/)] [[**Github**](https://github.com/robotuse-team/RobotUse)]<br>
 Junhoo Lee, Injun Baek, Seungyeon Kim, Suhyun Jeon, Minkyu Kim, Baekseung Kim, Nojun Kwak<br>
 
+* [**OpenRUA: Robot-Use Agents Are Zero-Shot Visuomotor Policies**](https://arxiv.org/abs/2610.02459) [**arXiv 2026.10**] [[**Project Page**](https://openrua.sh/)] [[**Github**](https://github.com/terminalworld/OpenRUA)]<br>
+Zhaoyang Chu, Earl T. Barr, Claire Le Goues, Peter O'Hearn, Mark Harman, Federica Sarro, He Ye<br>
+
 * [**Spotter: Let the Embodied Model Lead, and the VLM Reflect for It**](https://arxiv.org/abs/2609.36808) [**arXiv 2026.09**] [[**Project Page**](https://zqc3117.github.io/Spotter/)] [[**Github**](https://github.com/zqc3117/Spotter)]<br>
 Long Li, Qichao Zhao, Yue Yang, Fan Xu, Zhe Wang, Alan Wee-Chung Liew, Chao Qu, Heng Tao Shen, Shirui Pan<br>
 
