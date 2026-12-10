@@ -251,6 +251,10 @@ Tencent
 
 > ### LLMs with RL or World Model
 
+* [**Spatial Harness: Grounding Spatial Reasoning in Executable World States with Physics Engines**](https://arxiv.org/abs/2611.11344) [**NeurIPS 2026**] [[**Project Page**](https://spatial-harness.github.io/)] [[**Github**](https://github.com/tmlr-group/Spatial-Harness)]<br>
+Chentao Cao<sup>1</sup>, Zhanke Zhou<sup>1</sup>, Sangni Duan<sup>1</sup>, Bo Han<sup>1</sup>, Hang Li<sup>2</sup><br>
+<sup>1</sup>TMLR Group, Hong Kong Baptist University <sup>2</sup>ByteDance Seed
+
 * [**EMPIRIC: Experiment-Driven Learning of Residual World Models for Robot Planning**](https://arxiv.org/abs/2609.35047) [**arXiv 2026.09**] [[**Project Page**](https://basisresearch.github.io/empiric/)] [[**Github**](https://github.com/BasisResearch/predicators)]<br>
 Yichao Liang, Amber Li, Dat Nguyen, Emily Bunnapradist, Michelangelo Naim, Sreela Kodali, Matteo Merler, Bowen Li, Kiran Gopinathan, Yiyun Liu, Nikhil Pimpalkhare, Joshua B. Tenenbaum, Adrian Weller, Zenna Tavares, Tom Silver, Kevin Ellis<br>
 
