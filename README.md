@@ -25,6 +25,7 @@ Watch this repository for the latest updates and **feel free to raise pull reque
 
 <!---
 ## Development of Embodied Robotics and Benchmarks
+- [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — record & replay AI coding-agent runs offline.
 
 <table>
