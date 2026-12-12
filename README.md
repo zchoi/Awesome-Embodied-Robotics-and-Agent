@@ -667,6 +667,11 @@ Abhishek Das<sup>1</sup>, Samyak Datta<sup>1</sup>, Georgia Gkioxari2<sup>2</sup
 <sup>1</sup>Georgia Institute of Technology, <sup>2</sup>Facebook AI Research
 
 > ### Rearrangement
+
+* [**GALA: Geometry-Aware Language Model for Controllable Object Arrangement**](https://arxiv.org/abs/2610.28280) [**SIGGRAPH Asia 2026**] [[**Github**](https://github.com/xccElephant/GALA)] [[**Project Page**](https://xccelephant.github.io/paper/gala/)] [[**Model**](https://huggingface.co/ChuchengXiang/GALA-0.7B)] [[**Dataset**](https://huggingface.co/datasets/ChuchengXiang/GALA-Dataset)]<br>
+Chucheng Xiang, Runze Wang, Zhi Deng, Ruchao Bao, Yuanwei Zhang, Yuxuan Xie, Hanliu Wang, Liangzhen Fei, Wenzheng Wu, Cheng Wan, Peifeng Li, Zhongyuan Liu, and Ligang Liu<br>
+University of Science and Technology of China, Tencent, Tsinghua University, Hong Kong University of Science and Technology
+
 * [**A Simple Approach for Visual Room Rearrangement: 3D Mapping and Semantic Search**](https://openreview.net/pdf?id=fGG6vHp3W9W) [**ICLR 2023**] <br> 
 <sup>1</sup>Brandon Trabucco, <sup>2</sup>Gunnar A Sigurdsson, <sup>2</sup>Robinson Piramuthu, <sup>2,3</sup>Gaurav S. Sukhatme, <sup>1</sup>Ruslan Salakhutdinov<br>
 <sup>1</sup>CMU, <sup>2</sup>Amazon Alexa AI, <sup>3</sup>University of Southern California
