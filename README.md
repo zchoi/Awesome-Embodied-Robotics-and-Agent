@@ -835,6 +835,8 @@ TXin Lai<sup>1</sup> Zhuotao Tian<sup>2</sup> Yukang Chen<sup>1</sup> Yanwei Li<
 Tianhao Wei<sup>1*</sup>, Liqian Ma<sup>12*</sup>, Rui Chen<sup>1</sup>, Weiye Zhao<sup>1</sup>, Changliu Liu<sup>1</sup>
 <sup>*</sup>Equal Contribution <sup>1</sup>Carnegie Mellon University <sup>2</sup>Tsinghua University
 
+* [**Kalanos Grader**](https://github.com/KalanosAI/kalanos): Audits LeRobot, HDF5, and MCAP/ROS 2 recordings locally before training — scores assessable episodes 0–100 and flags frozen frames, flatlined signals, and timing faults when the recording supports those checks.
+
 <!--## Star History
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=zchoi/Awesome-Embodied-Agent-with-LLMs&type=Date)](https://star-history.dera.page/#zchoi/Awesome-Embodied-Agent-with-LLMs&Date)-->
