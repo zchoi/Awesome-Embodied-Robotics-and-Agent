@@ -572,6 +572,11 @@ Andrew Szot<sup>1,2</sup> Unnat Jain<sup>1</sup> Dhruv Batra<sup>1,2</sup> Zsolt
 
 > ### Vision and Language Navigation
 
+* [**A Simple Yet Effective Agent for Open-World Aerial Object Search**](https://arxiv.org/abs/2611.34115) [**arXiv 2026**] [[**Github**](https://github.com/beilu-zhuma/SimpleUAV)]<br>
+Jitai Hao<sup>1,∗</sup>, Liangxing Yang<sup>1,∗</sup>, Zhenyang Li<sup>2</sup>, Fan Liu<sup>3</sup>, Qiang Huang<sup>1,†</sup>, Jun Yu<sup>1,†</sup><br>
+<sup>1</sup>Harbin Institute of Technology, <sup>2</sup>Hong Kong Polytechnic University, <sup>3</sup>Southeast University<br>
+<sup>∗</sup>Equal contribution, <sup>†</sup>Corresponding authors
+
 * [**Agent Journey Beyond RGB: Hierarchical Semantic-Spatial Representation Enrichment for Vision-and-Language Navigation**](https://ojs.aaai.org/index.php/AAAI/article/view/38948) [**AAAI 2026**] [[**Github**](https://github.com/HCI-LMC/VLN-SUSA)]<br>
 Xuesong Zhang<sup>1</sup>, Yunbo Xu<sup>1</sup>, Jia Li<sup>1</sup>, Ruonan Liu<sup>2</sup>, Zhenzhen Hu<sup>1</sup><br>
 <sup>1</sup>Hefei University of Technology, <sup>2</sup>Shanghai Jiao Tong University
