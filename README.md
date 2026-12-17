@@ -339,6 +339,9 @@ Inria, Flowers Laboratory.
 
 > ### Planning and Manipulation or Pretraining
 
+* [**The Peak Attracts Hypocritical Allegiance, While Dusk Witnesses Devout Believers**](https://doi.org/10.5281/zenodo.25214329) [**Zenodo preprint 2026.12**] [[**Github**](https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers)]<br>
+Ruotong Wang<br>
+
 * [**Just Because You're Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents**](https://doi.org/10.5281/zenodo.25306657) [**Zenodo preprint 2026.12**] [[**Github**](https://github.com/mikamikasuki/StreamingRUA)]<br>
 Ruotong Wang<br>
 
