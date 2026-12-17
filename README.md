@@ -339,6 +339,9 @@ Inria, Flowers Laboratory.
 
 > ### Planning and Manipulation or Pretraining
 
+* [**Just Because You're Too Late: How Physics Shapes the Value of Information in Streaming Robot-Use Agents**](https://doi.org/10.5281/zenodo.25306657) [**Zenodo preprint 2026.12**] [[**Github**](https://github.com/mikamikasuki/StreamingRUA)]<br>
+Ruotong Wang<br>
+
 * [**MJev-Spatial: System One Spatial Intelligence via Native Attention Matching**](https://arxiv.org/abs/2610.22276) [**arXiv 2026.10**] [[**Code**](https://github.com/Fr0zenCrane/MJev-Spatial)]<br>
 Luozheng Qin, Yuhan Zhu, Changhai Zhou, Qian Qiao, Jun Gao, Yuhua Zhou, Harry Zhang, Xiangyu Zeng, Yuxuan Liu, Yuxin Lu, Kaijie Chen, Andrew Chen, Pony Ma<br>
 
