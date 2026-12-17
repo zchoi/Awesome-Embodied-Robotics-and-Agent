@@ -129,6 +129,10 @@ Gaoling School of Artificial Intelligence, Renmin University of China
 
 > ### Vision-Language-Action Model
 
+* [**Real-Time VLAs with World Model Foresight**](https://arxiv.org/abs/2612.17132) [**AAAI 2027**] [[Github](https://github.com/ky-ji/WM4VLA)] [[Project Page](https://wm4vla.github.io/)]<br>
+Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, Yuan Meng, Zhi Wang<br>
+Tsinghua University, Velabot AI, Peking University
+
 * [**Generalizable VLA Finetuning via Representation Anchoring and Language-Action Alignment**](https://arxiv.org/abs/2607.13429) [**arXiv 2026**] [[Github](https://github.com/dwipddalal/Anchor-Align)][[Project page](https://anchoralignvla.github.io/)][[HuggingFace🤗](https://huggingface.co/Dwipz/Anchor-Align)]<br>
 Dwip Dalal, Shivansh Patel, Chahit Jain, Jeonghwan Kim, Utkarsh Mishra, Yuchen Song, Alex Baratian, Hyeonjeong Ha, Heng Ji, Svetlana Lazebnik, Unnat Jain<br>
 University of Illinois Urbana-Champaign, Texas A&M University, University of California, Irvine
