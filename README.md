@@ -6,6 +6,7 @@
 Watch this repository for the latest updates and **feel free to raise pull requests if you find some interesting papers**!
 
 ## News🔥
+[2026/12/17] 🎉 Add **π1**, an Action-native pre-training model for long-horizon reasoning and dexterous control. 🦾<br>
 [2026/09/10] 🎉 Our survey paper "A Survey on Efficient Vision-Language-Action Models" has been accepted by **IEEE TPAMI**!<br>
 [2026/05/11] 🎉 Add **NavSpace: How Intelligent Agents Follow Spatial Intelligence Instructions** (**ICRA 2026**), the first benchmark for evaluating spatial intelligence in embodied navigation, with open-sourced dataset, evaluation code, and baseline **SNav**. [[arXiv]](https://arxiv.org/abs/2510.08173) [[Github]](https://github.com/TidalHarley/NavSpace)<br>
 [2025/10/30] 🎉 Our survey paper "**A Survey on Efficient Vision-Language-Action Models**" [[arXiv]](https://arxiv.org/abs/2510.24795) has been released!<br>
@@ -128,6 +129,9 @@ Fudan NLP Group, miHoYo Inc
 Gaoling School of Artificial Intelligence, Renmin University of China
 
 > ### Vision-Language-Action Model
+
+* [**π1: Action-native pre-training for long-horizon reasoning and dexterous control**](https://www.pi.website/download/pi1.pdf) [[Project Page](https://pi.website/pi1)]<br>
+Physical Intelligence
 
 * [**Real-Time VLAs with World Model Foresight**](https://arxiv.org/abs/2612.17132) [**AAAI 2027**] [[Github](https://github.com/ky-ji/WM4VLA)] [[Project Page](https://wm4vla.github.io/)]<br>
 Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, Yuan Meng, Zhi Wang<br>
