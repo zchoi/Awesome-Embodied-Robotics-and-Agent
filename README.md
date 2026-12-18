@@ -141,6 +141,10 @@ Tsinghua University, Velabot AI, Peking University
 Dwip Dalal, Shivansh Patel, Chahit Jain, Jeonghwan Kim, Utkarsh Mishra, Yuchen Song, Alex Baratian, Hyeonjeong Ha, Heng Ji, Svetlana Lazebnik, Unnat Jain<br>
 University of Illinois Urbana-Champaign, Texas A&M University, University of California, Irvine
 
+* [**DyQ-VLA: Dynamic Quantization and Compensation for VLA models with Runtime Error Awareness**](https://arxiv.org/abs/2603.07904) [**ICLR 2027**] [[Github](https://github.com/zhengzihaoPKU/DyQ-VLA)] [[Project Page](https://zhengzihaopku.github.io/DyQ-VLA/)]<br>
+Zihao Zheng, Hangyu Cao, Chibang Tao, Zhihao Mao, Lingyue Zhang, Maoliang Li, Jiayu Chen, Hailong Zou, Xuanzhe Liu, Donggang Cao, Hong Mei, Xiang Chen<br>
+Peking University, Northwestern Polytechnical University
+
 * [**ABot-M0: VLA Foundation Model for Robotic Manipulation with Action Manifold Learning**](https://arxiv.org/abs/2602.11236) [**arXiv 2026**] [[Github](https://github.com/amap-cvlab/ABot-Manipulation)][[Project page](https://amap-cvlab.github.io/ABot-Manipulation/)]<br>
 AMAP CV Lab, Alibaba Group
 
