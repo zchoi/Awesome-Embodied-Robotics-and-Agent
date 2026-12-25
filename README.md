@@ -701,6 +701,9 @@ University of Science and Technology of China, Tencent, Tsinghua University, Hon
 
 > ### Benchmark
 
+* [**WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?**](https://arxiv.org/abs/2612.40532) [**arXiv 2026.12**] [[**Github**](https://github.com/worldEngineDev/WEDex-Harness)] [[**Project Page**](https://worldengine.ai/wedex/)]<br>
+WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, Haonan Chang, Jiawei Yang, Di Huang, and Yue Wang<br>
+
 * [**RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?**](https://arxiv.org/abs/2611.41314) [**arXiv 2026.11**] [[**Github**](https://github.com/JunhaoWu7/RIFT)] [[**Project Page**](https://rift-team.github.io/)] [[**Dataset**](https://huggingface.co/datasets/JunhaoWu7/RIFT)]<br>
 Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou, and Yongchao Chen<br>
 Tsinghua University, Chongqing University, University of Chinese Academy of Sciences
