@@ -343,6 +343,10 @@ Inria, Flowers Laboratory.
 
 > ### Planning and Manipulation or Pretraining
 
+* [**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**](https://arxiv.org/abs/2612.31345) [**arXiv 2026.12**] [[**Project Page**](https://auro-rua.github.io/)] [[**Github**](https://github.com/ruili3/auro-rua)]<br>
+Rui Li<sup>1</sup>, Zexin He<sup>1</sup>, Chengkai Jin<sup>1</sup>, Zhi Hou<sup>2</sup>, Xingang Pan<sup>1</sup><br>
+<sup>1</sup>S-Lab, Nanyang Technological University, <sup>2</sup>ACE Robotics
+
 * [**The Peak Attracts Hypocritical Allegiance, While Dusk Witnesses Devout Believers**](https://doi.org/10.5281/zenodo.25214329) [**Zenodo preprint 2026.12**] [[**Github**](https://github.com/mikamikasuki/The-Peak-attracts-hypocritical-allegiance-while-Dusk-witnesses-devout-believers)]<br>
 Ruotong Wang<br>
 
