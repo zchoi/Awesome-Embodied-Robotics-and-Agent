@@ -869,6 +869,8 @@ Tianhao Wei<sup>1*</sup>, Liqian Ma<sup>12*</sup>, Rui Chen<sup>1</sup>, Weiye Z
 
 * [**Kalanos Grader**](https://github.com/KalanosAI/kalanos): Audits LeRobot, HDF5, and MCAP/ROS 2 recordings locally before training — scores assessable episodes 0–100 and flags frozen frames, flatlined signals, and timing faults when the recording supports those checks.
 
+* [**itwalks**](https://github.com/abdumutalipabay0/itwalks): Lets a coding agent turn one message into a small legged robot — the agent draws the body, itwalks finds a gait in MuJoCo, tests it in 100 varied worlds, and writes a 3D page, a video and the program for an Arduino, ESP32 or Pico. Simulation only so far.
+
 <!--## Star History
 
 [![Star History Chart](https://star-history.dera.page/svg?repos=zchoi/Awesome-Embodied-Agent-with-LLMs&type=Date)](https://star-history.dera.page/#zchoi/Awesome-Embodied-Agent-with-LLMs&Date)-->
