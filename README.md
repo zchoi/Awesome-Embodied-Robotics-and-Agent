@@ -68,6 +68,17 @@ Watch this repository for the latest updates and **feel free to raise pull reque
 
 Figure 1. **The Organization of Our Survey.** We systematically categorize efficient VLAs into three core pillars: (1) Efficient Model Design, encompassing efficient architectures and model compression techniques, (2) Efficient Training, covering efficient pre-training and post-training strategies, and (3) Efficient Data Collection, including efficient data collection and augmentation methods. The framework also reviews VLA foundations, key applications, challenges, and future directions, establishing the groundwork for advancing scalable embodied intelligence.
 
+## Awesome-Embodied-Agent × Infistar (无限星河AI)｜低至官方 0.1 折 · Claude, GPT, Gemini, Grok, DeepSeek & more — one key, up to 99% off
+>💥 低至官方 0.1 折，省 99% / Up to 99% off (from 0.1x official pricing)<br>
+>✅ 100% 官方纯血可验真 / Official upstreams, 100% genuine & verifiable<br>
+>⚡ 上千线路冗余自动切换 / 1,000+ redundant routes with auto failover<br>
+>🧩 200+ 模型、16 品牌一个 Key / 200+ models from 16 brands under one key<br>
+>🏆 100+ 顶级开源项目推荐 / Recommended by 100+ top OSS (up to 100k+ stars)<br>
+>🎯 具身智能与多模态模型实验、论文复现与评测，一个 Key 调全线模型 / Run embodied AI, VLM experiments & benchmarks with one key<br>
+>🎁 Awesome-Embodied-Agent 用户[专属链接](https://www.infistar.cc/register?aff=AWESOMEEMBODIEDR&ref_source=link)注册直接送 ¥5 / Sign up via exclusive link for ¥5 free<br>
+<a href="https://www.infistar.cc/register?aff=AWESOMEEMBODIEDR&ref_source=link">
+  <img width="100%" alt="Awesome-Embodied-Agent × Infistar 无限星河AI｜点击注册领取 ¥5 · Sign up for ¥5 free" src="https://github.com/user-attachments/assets/aa226cf9-d474-460f-8412-1e4f54beb471" />
+</a>
 
 ## Table of Contents 🍃
 - [Survey](#survey)
