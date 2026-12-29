@@ -144,6 +144,10 @@ Gaoling School of Artificial Intelligence, Renmin University of China
 * [**π1: Action-native pre-training for long-horizon reasoning and dexterous control**](https://www.pi.website/download/pi1.pdf) [[Project Page](https://pi.website/pi1)]<br>
 Physical Intelligence
 
+* [**Improving Generalist Policies via Contrastive Flow at Test-Time**](https://arxiv.org/abs/2612.27445) [**arXiv 2026.12**] [[Github](https://github.com/dwipddalal/ContrastFlow)] [[Project Page](https://contrastflow.github.io/)]<br>
+Dwip Dalal, Chahit Jain, Aditya Potnis, Paul Pamichev, Yanlin Chen, Svetlana Lazebnik, Unnat Jain<br>
+University of Illinois Urbana-Champaign, Apple, University of California, Irvine
+
 * [**Real-Time VLAs with World Model Foresight**](https://arxiv.org/abs/2612.17132) [**AAAI 2027**] [[Github](https://github.com/ky-ji/WM4VLA)] [[Project Page](https://wm4vla.github.io/)]<br>
 Kangye Ji, Lei Bai, Huanan Liu, Ye Li, Hanyun Cui, Liuyang Song, Chenglei Wu, Hongbo Zhang, Yuan Meng, Zhi Wang<br>
 Tsinghua University, Velabot AI, Peking University
