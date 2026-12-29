@@ -719,6 +719,10 @@ University of Science and Technology of China, Tencent, Tsinghua University, Hon
 * [**WEDex: Can Frontier Models Control Two Dexterous Hands in the Real World?**](https://arxiv.org/abs/2612.40532) [**arXiv 2026.12**] [[**Github**](https://github.com/worldEngineDev/WEDex-Harness)] [[**Project Page**](https://worldengine.ai/wedex/)]<br>
 WorldEngine AI Inc., Boqian Li, Changhao Song, Jieyu Zhao, Haonan Chang, Jiawei Yang, Di Huang, and Yue Wang<br>
 
+* [**RoboRookie: Benchmarking Embodied Manipulation in Realistic Hidden-State Search Tasks**](https://arxiv.org/abs/2612.26252) [**arXiv 2026.12**] [[**Github**](https://github.com/Elvin-yk/RoboRookie)]<br>
+Kai Ye<sup>1,2</sup>, Songyang Ding<sup>1</sup>, Hongru Zhang<sup>1,2</sup>, Zewei Ye<sup>1</sup>, Chengyang Dong<sup>3</sup>, Kai Wang<sup>4</sup>, Yanzhi Hua<sup>5</sup>, Songyuan Wu<sup>2</sup>, Jihai Xu<sup>2</sup>, Jie Zhao<sup>2</sup>, Bo Zhao<sup>1</sup><br>
+<sup>1</sup>School of AI, Shanghai Jiao Tong University, <sup>2</sup>Boden AI, <sup>3</sup>The University of Hong Kong, <sup>4</sup>The Chinese University of Hong Kong, Shenzhen, <sup>5</sup>East China University of Science and Technology
+
 * [**RIFT: How Faithfully Can Agents Reconstruct Interactive Worlds?**](https://arxiv.org/abs/2611.41314) [**arXiv 2026.11**] [[**Github**](https://github.com/JunhaoWu7/RIFT)] [[**Project Page**](https://rift-team.github.io/)] [[**Dataset**](https://huggingface.co/datasets/JunhaoWu7/RIFT)]<br>
 Junhao Wu, Haoyun Yang, Yixiao Huo, Alex Zhou, and Yongchao Chen<br>
 Tsinghua University, Chongqing University, University of Chinese Academy of Sciences
