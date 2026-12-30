@@ -144,6 +144,10 @@ Gaoling School of Artificial Intelligence, Renmin University of China
 * [**π1: Action-native pre-training for long-horizon reasoning and dexterous control**](https://www.pi.website/download/pi1.pdf) [[Project Page](https://pi.website/pi1)]<br>
 Physical Intelligence
 
+* [**Gamma-Zero (γ₀): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation**](https://arxiv.org/abs/2612.44265) [**arXiv 2026.12**] [[Github](https://github.com/Gamma-Robot/Gamma-Zero)] [[Project Page](https://gamma0-robotics.github.io/)]<br>
+Jiakun Zheng, Zehao Yu, Feng Jian, Jiyuan Shi, Chenjia Bai, Xuelong Li<br>
+Institute of Artificial Intelligence (TeleAI), China Telecom, Northwestern Polytechnical University, Fudan University, Shanghai Jiao Tong University, Gamma Robotics
+
 * [**Improving Generalist Policies via Contrastive Flow at Test-Time**](https://arxiv.org/abs/2612.27445) [**arXiv 2026.12**] [[Github](https://github.com/dwipddalal/ContrastFlow)] [[Project Page](https://contrastflow.github.io/)]<br>
 Dwip Dalal, Chahit Jain, Aditya Potnis, Paul Pamichev, Yanlin Chen, Svetlana Lazebnik, Unnat Jain<br>
 University of Illinois Urbana-Champaign, Apple, University of California, Irvine
