@@ -26,6 +26,7 @@ Watch this repository for the latest updates and **feel free to raise pull reque
 
 <!---
 ## Development of Embodied Robotics and Benchmarks
+- [BotsTest AI Lab](https://ai.botstest.com/) - Free, zero-install browser robotics simulation workbench running MuJoCo 4.2.0 WASM and Rapier3D across 74 MuJoCo Menagerie robots, 3-tier physics-verified tasks (Easy/Medium/Hard), classical control labs, and VLA benchmarks.
 - [EmbodiedCN](https://embodiedcn.com/) - Free, source-verified directory of 628 humanoid robot models, 250 manufacturers, 826 configurations, spec comparisons, and developer SDK resources (also in [French — Entropy Robot](https://entropyrobot.com/) and [Spanish — LookForBot](https://lookforbot.com/)).
 - [Continuum-AI-Corp/OrcaReplay](https://github.com/Continuum-AI-Corp/OrcaReplay) — record & replay AI coding-agent runs offline.
 
